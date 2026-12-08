@@ -3,7 +3,7 @@
 An AI-powered study companion that transforms uploaded study documents into concise summaries, interactive flashcards, and practice quizzes for faster exam revision.
 
 ## Live Demo
-🔗 [View Live App](revisionpulse-ai.streamlit.app/)
+🔗 [View Live App](https://revisionpulse-ai.streamlit.app/)
 
 ## Key Features
 - **Document Upload:** Upload notes or study materials for instant AI processing.
